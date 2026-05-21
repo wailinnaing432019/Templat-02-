@@ -1,0 +1,301 @@
+@charset "UTF-8";
+
+:root {
+  --text-primary: #141414;
+  --text-secondary: #EFEFEF;
+  --text-orange: #FF8364;
+
+  --btn-bg: #FF8364;
+  --btn-text: #FFFFFF;
+  --btn-border: #707070;
+}
+
+@font-face {
+  font-family: 'IBMPlexSan-Rg';
+  src: url('../fonts/IBMPlexSans-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'IBMPlexSan-Md';
+  src: url('../fonts/IBMPlexSans-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'IBMPlexSan-Bd';
+  src: url('../fonts/IBMPlexSans-Bold.ttf') format('truetype');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'IBMPlexSan-Rg', sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+
+}
+
+/* common classes  */
+
+
+.d-flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.ft-ibm-bold {
+  font-family: 'IBMPlexSan-Bd', sans-serif;
+}
+
+.ft-ibm-regular {
+  font-family: 'IBMPlexSan-Rg', sans-serif;
+}
+
+.ft-ibm-medium {
+  font-family: 'IBMPlexSan-Md', sans-serif;
+}
+
+.fs-14 {
+  font-size: 14px;
+}
+
+.fs-16 {
+  font-size: 16px;
+}
+
+.fs-18 {
+  font-size: 18px;
+}
+
+.fs-20 {
+  font-size: 20px;
+}
+
+.color-primary {
+  color: var(--text-primary);
+}
+
+.color-secondary {
+  color: var(--text-secondary);
+}
+
+.color-orange {
+  color: var(--text-orange);
+}
+
+/* header section */
+.header-sec {
+  background-image: url("../img/banner_background.png");
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+  padding-bottom: 80px;
+}
+
+.navbar {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 35px 40px;
+  position: relative;
+}
+
+.nav-items {
+  display: flex;
+}
+
+.nav-items.is-active {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding-top: 15%;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item:not(:last-child) {
+  margin-right: 10px;
+}
+
+.nav-item a {
+  text-decoration: none;
+  padding: 8px 28px;
+}
+
+.nav-item.active a {
+  background-color: var(--btn-bg);
+  color: var(--text-secondary) !important;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+/* menu bar  */
+.menu-bar {
+  display: none;
+  /* z-index: 20; */
+}
+
+
+
+
+/* banner section */
+.banner-sec {
+  padding: 70px 55px 50px 55px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.banner__icon {
+  padding-bottom: 35px;
+}
+
+
+
+.banner__ttl {
+  font-size: 64px;
+  line-height: 78px;
+}
+
+.banner__des {
+  line-height: 30px;
+  padding: 3px 5px 0px 5px;
+}
+
+.banner__btn {
+  padding: 8px 40px;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: 1px solid var(--btn-border);
+  cursor: pointer;
+  border-radius: 5px;
+  margin: 27px 0px;
+}
+
+/* for tablet  */
+@media only screen and (min-width:768px) and (max-width:1024px) {}
+
+/* for mobile  */
+@media all and (max-width:767.9px) {
+  /* comon classes  */
+
+  .logo__img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .logo {
+    width: 40%;
+  }
+
+  .header-sec {
+    padding-bottom: 3.417vw;
+  }
+
+
+  .navbar {
+    /* max-width: 640px; */
+    margin: 0 auto;
+    padding: 5.557vw 5.208vw;
+    align-items: normal;
+  }
+
+  .nav-items {
+    display: none;
+  }
+
+  /* menu bar  */
+  .menu-bar {
+    width: 6.25vw;
+    height: 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 1.1vw;
+    z-index: 999;
+  }
+
+  .menu-bar span {
+    display: block;
+    width: 100%;
+    height: 0.469vw;
+    background-color: var(--btn-bg);
+    border-radius: 0.313vw;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .menu-bar.is-active span:nth-child(1) {
+    transform: translateY(2.25vw) rotate(45deg);
+  }
+
+  .menu-bar.is-active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-bar.is-active span:nth-child(3) {
+    transform: translateY(-2.406vw) rotate(-45deg);
+  }
+
+  /* banner section  */
+  .banner-sec {
+    max-width: 90.625vw;
+    /* width: 100%; */
+    padding: 0;
+    margin: 7.813vw auto;
+  }
+
+  .banner__icon {
+    padding-bottom: 2.557vw;
+    max-width: 100%;
+  }
+
+  .icon__img {
+    width: 10%;
+  }
+
+  .banner__ttl {
+    font-size: 7.031vw;
+    line-height: 9.375vw;
+    padding-bottom: 2.4vw;
+  }
+
+  .banner__des {
+    font-size: 2.813vw;
+    line-height: 4.688vw;
+    font-family: 'IBMPlexSan-Rg', sans-serif;
+    padding: 0;
+  }
+
+  .banner__btn {
+    padding: 1.3vw 6.408vw;
+    font-size: 2.813vw;
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
+    border: 0.13vw solid var(--btn-border);
+    cursor: pointer;
+    border-radius: 1.651vw;
+    margin: 2.516vw 0px;
+  }
+
+}
