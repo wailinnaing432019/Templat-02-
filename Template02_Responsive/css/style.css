@@ -427,10 +427,16 @@ a.contact-btn {
 
 .location-box {
   position: absolute;
+  /* left: 5px; */
   bottom: 5px;
   background-color: var(--btn-text);
-  margin: 0px 10px;
+  margin: 0px 30px;
   padding: 20px 20px 20px 20px;
+}
+
+.lt-side,
+.rt-side {
+  width: 225px;
 }
 
 /* for tablet  */
